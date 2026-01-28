@@ -1,0 +1,10 @@
+{
+  "name": "kodesiana-ipb-promotor",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "./ipb_promotor"
+  },
+  "observability": {
+    "enabled": false
+  }
+}

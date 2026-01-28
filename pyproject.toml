@@ -1,0 +1,25 @@
+[project]
+name = "ipb-repo-analysis"
+version = "0.1.0"
+description = "Web scraping module for IPB Repository and various data analysis"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    # Data & PDF
+    "pandas>=3.0.0",
+    "hvplot>=0.12.2",
+    "pymupdf>=1.26.7",
+    "networkx>=3.6.1",
+    # Web Scraping
+    "httpx>=0.28.1",
+    "scrapy>=2.14.1",
+    # Utils
+    "tqdm>=4.67.1",
+    "joblib>=1.5.3",
+    "ipykernel>=7.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.14",
+]
